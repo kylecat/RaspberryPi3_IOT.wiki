@@ -10,7 +10,7 @@
 git push [remote] 把檔案push到remote repository的branch，一般來說都是 git push origin master<br\>
 git config --list 查看自己的設定值。<br\>
 git status 查看目前這個repo的檔案狀態。<br\>
-git config --global core.editor [***] 指定編輯器為***<br\>
+git config --global core.editor [\***] 指定編輯器為\***<br\>
 git rm -f [filename] 移除filename的暫存，並把它刪除<br\>
 git rm --cached [filename] 移除filename的暫存，成為未追蹤，但不刪除。<br\>
 git mv a b = mv a b + git rm a + git add b<br\>
@@ -23,4 +23,4 @@ git config --global alias.[short] [command] 將command alias 為short<br\>
 git branch [branchname] 新增一個為branchname 的branch<br\>
 git checkout [branchname] 將HEAD移到branchname的branch<br\>
 git branch -d [branchname] 刪除branchname<br\>
-[<參考資料>[資工雜筆] 初用git和github——一些簡單指令的筆記]https://noootown.wordpress.com/2015/06/19/git-first-use/<br\>
+[<參考資料>初用git和github——一些簡單指令的筆記](https://noootown.wordpress.com/2015/06/19/git-first-use/)<br\>
